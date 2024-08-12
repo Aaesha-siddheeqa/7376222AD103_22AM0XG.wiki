@@ -4,5 +4,6 @@
 3. Installed the vs code and also installed python inside vs code.
 ![image](https://github.com/user-attachments/assets/c7f0325f-e939-4277-a0a2-9d9536c91468)
 4. open the command prompt and executed the command docker version.
-![image](https://github.com/user-attachments/assets/161c066a-fee4-42fc-ad4d-5334fcabd69d)
+![image](https://github.com/user-attachments/assets/09922e40-76c9-4770-a1a9-90b3c30d318d)
+
 
