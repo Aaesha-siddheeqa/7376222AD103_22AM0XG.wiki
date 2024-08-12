@@ -9,7 +9,7 @@
 5. Executed the command docker info and docker system info. Both command perform similar steps.
 ![image](https://github.com/user-attachments/assets/dc025053-2e14-4f29-9c12-e722410c6b22)
 ![image](https://github.com/user-attachments/assets/51760dcc-864a-4412-8b05-675d109ccb39)
-6. Executed the command dockor --help
+6. Executed the command docker --help
 ### DOCKER REGISTRY COMMAND:
 ![image](https://github.com/user-attachments/assets/2d42eb0b-3248-4041-89df-7bb4108f49fa)
 7. Executed login and logout command namely docker login and docker logout.
@@ -23,5 +23,13 @@
 13. docker ps -a
 14. docker images
 15. docker rmi image_name
+-i- interactive
+-d- detached
+-t -tty =telytypewriter
+docker stop container-id used to stop the docker 
+docker restart - used to restart the container
+docker start -used to start the container
+docker logs container_id 
+
 
 
