@@ -30,6 +30,14 @@ docker stop container-id used to stop the docker
 docker restart - used to restart the container
 docker start -used to start the container
 docker logs container_id 
+docker run -itd -p 80:80 nginx
+docker run -itd -p 
+FROM create  new build stage from a base image
+LABEL Add meta data to an image
+MAINTAINER - Specify the author of an image
+
+
+
 
 
 
