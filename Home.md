@@ -35,7 +35,7 @@ docker run -itd -p
 FROM create  new build stage from a base image
 LABEL Add meta data to an image
 MAINTAINER - Specify the author of an image
-
+to create container docker run -itd -p 80:80 nginx
 
 
 
