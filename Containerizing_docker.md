@@ -34,14 +34,15 @@ DOCKER REGISTRY COMMAND:
 ![image](https://github.com/user-attachments/assets/0aedc449-6e2e-45ec-ab8c-a59cdde62f63)
 
 9. Executed the command
-docker ps -a(list all containers. Find stopped container to remove it)
-docker ps(list running container)
+->docker ps -a(list all containers. Find stopped container to remove it)
+->docker ps(list running container)
 
 10. Executed the command
-docker rm container_id
+->docker rm container_id
 ![image](https://github.com/user-attachments/assets/511a8dd4-de31-4965-8718-fd8d4cca8e64)
 
-11. docker rmi image_name
+11. Executed the command
+->docker rmi image_name
 ![image](https://github.com/user-attachments/assets/b6c58875-8412-4dc2-a5a8-7e98ac5d562f)
 
 12. Basic Docker Run Options
@@ -65,7 +66,7 @@ Detached Mode: The -d option runs the container in detached mode, meaning it wil
 ![image](https://github.com/user-attachments/assets/4230438c-fbf6-4851-ab1d-ae19dadf7d78)
 
 15. Executed the log command
-docker logs
+->docker logs
 This shows the output that the container has logged to STDOUT
 ![image](https://github.com/user-attachments/assets/4814fdff-4799-4703-8b48-432d36f4e97a)
 
@@ -75,3 +76,15 @@ FROM create new build stage from a base image
 LABEL Add meta data to an image
 MAINTAINER – Specify the author of an image
 to create container docker run -itd -p 80:80 nginx
+docker inspect image_name
+docker save -o myImage.tar myImage
+docker load -i http.tar
+docker exec -it mycontainer/bin/bash
+docker inspect --type=container container_id 
+docker run -dt nginx
+docker ps
+docker exec -it mycontainerid/bin/bash
+how to come out from container exit
+docker rename container name new name
+docker system prune
+docker history image_name
