@@ -88,3 +88,12 @@ how to come out from container exit
 docker rename container name new name
 docker system prune
 docker history image_name
+docker compose version
+docker compose up
+docker compose up -d
+docker compose stop
+docker compose ps
+docker compose restart
+docker compose down
+docker compose logs
+docker compose version
