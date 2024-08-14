@@ -143,3 +143,7 @@ This command removes all unused containers, networks, images, and optionally, vo
 32. Executed the logs command
 ->docker compose logs
 ![image](https://github.com/user-attachments/assets/ea5e2614-ffe6-41cf-810b-73fea015c1d1)
+
+# CREATION OF SAMPLE FLASK APP AND BUILD AN DOCKER IMAGE
+![image](https://github.com/user-attachments/assets/4ede0d5f-adb5-4116-98b2-3e587e733fe9)
+![image](https://github.com/user-attachments/assets/760e2260-311e-4710-bc28-6823e05313c2)
