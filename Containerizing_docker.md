@@ -70,30 +70,76 @@ Detached Mode: The -d option runs the container in detached mode, meaning it wil
 This shows the output that the container has logged to STDOUT
 ![image](https://github.com/user-attachments/assets/4814fdff-4799-4703-8b48-432d36f4e97a)
 
-docker run -itd -p 80:80 nginx
-docker run -itd -p
-FROM create new build stage from a base image
-LABEL Add meta data to an image
-MAINTAINER – Specify the author of an image
-to create container docker run -itd -p 80:80 nginx
-docker inspect image_name
+16. Executed the run command 
+->docker run -itd -p 80:80 nginx
+![image](https://github.com/user-attachments/assets/76a74834-78f4-48c2-9e35-96222afe0b0f)
+
+17. Executed the inspect command
+->docker inspect image_name
+This command provides detailed information about an image. Replace image_name with the actual name of the image.
+![image](https://github.com/user-attachments/assets/d32825b8-445f-41b6-b8a8-f485faa2c671)
+
+18. Executed the save command
 docker save -o myImage.tar myImage
-docker load -i http.tar
-docker exec -it mycontainer/bin/bash
-docker inspect --type=container container_id 
-docker run -dt nginx
-docker ps
-docker exec -it mycontainerid/bin/bash
-how to come out from container exit
-docker rename container name new name
-docker system prune
-docker history image_name
-docker compose version
-docker compose up
-docker compose up -d
-docker compose stop
-docker compose ps
-docker compose restart
-docker compose down
-docker compose logs
-docker compose version
+This command saves the Docker image myImage to a tar file named myImage.tar
+![image](https://github.com/user-attachments/assets/4cd7b6f8-ef26-4ab4-9c66-ecf212488813)
+
+19. Executed the load commad
+docker load -i image_name.tar
+This command loads an image from a tar file into Docker.
+![image](https://github.com/user-attachments/assets/b9ee4d42-55ab-4d52-b7fa-0dfbf6c4a4b1)
+
+20. Executed the exec command
+->docker exec -it mycontainer ls /
+![image](https://github.com/user-attachments/assets/953b8123-8af2-43c6-8f5a-1bcda1449784)
+
+21. Executed the inspect command
+->docker inspect --type=container container_id 
+This command provides detailed information about a running container.
+![image](https://github.com/user-attachments/assets/4356bf37-9b6a-47ab-988c-2d59f20d7223)
+
+22. Executed the rename command
+->docker rename container_name new_name
+![image](https://github.com/user-attachments/assets/e0e1297c-2430-4282-9957-7d5eff8ac57a)
+
+23. Executed the system prone command
+->docker system prune
+This command removes all unused containers, networks, images, and optionally, volumes.
+![image](https://github.com/user-attachments/assets/5c2d9fa0-d112-4bb9-a547-67af9db3ef2f)
+
+24. Executed the history command
+->docker history image_name
+![image](https://github.com/user-attachments/assets/b04787ef-7627-4526-92ed-ea4910cb490a)
+
+# # DOCKER COMPOSE COMMAND:
+25. Executed the compose version
+->docker compose version
+![image](https://github.com/user-attachments/assets/e1602506-1e19-4f89-88a7-4271f6951304)
+
+26. Executed the compose up command
+->docker compose up
+![image](https://github.com/user-attachments/assets/230d5f9b-37f6-4d2a-a45a-eafe4f65bc0e)
+
+27. Executed the compose up -d command
+->docker compose up -d
+![image](https://github.com/user-attachments/assets/60aa7dc7-1c62-439a-8efe-d7ac805dcd26)
+
+28. Executed the stop command
+->docker compose stop
+![image](https://github.com/user-attachments/assets/5db361d6-3df9-47dc-a439-29938e6e3211)
+
+29. Executed the ps command
+->docker compose ps -a
+![image](https://github.com/user-attachments/assets/0e299541-83c8-4c7d-b7be-41652eb64e1d)
+
+30. Executed the restart command
+->docker compose restart
+![image](https://github.com/user-attachments/assets/3f5ee1bf-c862-40fe-9803-2a223c7e9665)
+
+31. Executed the restart command
+->docker compose down
+![image](https://github.com/user-attachments/assets/65f51311-109c-400a-b980-ede062da1c4f)
+
+32. Executed the logs command
+->docker compose logs
+![image](https://github.com/user-attachments/assets/ea5e2614-ffe6-41cf-810b-73fea015c1d1)
