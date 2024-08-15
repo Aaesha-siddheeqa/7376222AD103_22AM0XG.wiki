@@ -147,3 +147,6 @@ This command removes all unused containers, networks, images, and optionally, vo
 # CREATION OF SAMPLE FLASK APP AND BUILD AN DOCKER IMAGE
 ![image](https://github.com/user-attachments/assets/4ede0d5f-adb5-4116-98b2-3e587e733fe9)
 ![image](https://github.com/user-attachments/assets/760e2260-311e-4710-bc28-6823e05313c2)
+
+#CREATION OF AI_MODEL DOCKER IMAGE
+![image](https://github.com/user-attachments/assets/c98a6ad3-b6f4-48ed-806f-3cf0d76a6b2b)
