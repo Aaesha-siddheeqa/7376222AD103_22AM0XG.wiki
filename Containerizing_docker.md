@@ -150,3 +150,4 @@ This command removes all unused containers, networks, images, and optionally, vo
 
 #CREATION OF AI_MODEL DOCKER IMAGE
 ![image](https://github.com/user-attachments/assets/c98a6ad3-b6f4-48ed-806f-3cf0d76a6b2b)
+![image](https://github.com/user-attachments/assets/98f5ea3a-fedc-4e99-bdcf-bc5703d7fa31)
